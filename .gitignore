@@ -1,0 +1,85 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+# Qt Creator 个人配置文件（绝对禁止提交，每个人的环境配置不同）
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.autosave
+
+# 编译构建目录&编译临时文件
+build-*/
+[Dd]ebug/
+[Rr]elease/
+out/
+bin/
+lib/
+*.stash
+
+# Qt MOC/UIC/RCC 自动生成的中间文件
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+*.o
+*.obj
+*.idx
+*.pdb
+*.ilk
+
+# 可执行程序、动态库
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Qt IDE 缓存目录
+.qtc_clangd/
+.qt/
+*.cache
+
+# 系统临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo

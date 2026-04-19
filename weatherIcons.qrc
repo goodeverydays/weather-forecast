@@ -1,0 +1,32 @@
+<RCC>
+    <qresource prefix="/">
+        <file>weatherIcons/day/BigRain.png</file>
+        <file>weatherIcons/day/Blizzard.png</file>
+        <file>weatherIcons/day/Cloudy.png</file>
+        <file>weatherIcons/day/Fog.png</file>
+        <file>weatherIcons/day/HeavyRain.png</file>
+        <file>weatherIcons/day/HeavyRainTo ExtremelyHeavyRain.png</file>
+        <file>weatherIcons/day/LightRain.png</file>
+        <file>weatherIcons/day/LightSnow.png</file>
+        <file>weatherIcons/day/Sandstorm.png</file>
+        <file>weatherIcons/day/Shadow.png</file>
+        <file>weatherIcons/day/Sunny.png</file>
+        <file>weatherIcons/day/thunder shower.png</file>
+        <file>weatherIcons/day/Thunderstorm.png</file>
+        <file>weatherIcons/day/ModerateRain.png</file>
+        <file>weatherIcons/night/BigRain.png</file>
+        <file>weatherIcons/night/Blizzard.png</file>
+        <file>weatherIcons/night/Cloudy.png</file>
+        <file>weatherIcons/night/Fog.png</file>
+        <file>weatherIcons/night/HeavyRain.png</file>
+        <file>weatherIcons/night/HeavyRainTo ExtremelyHeavyRain.png</file>
+        <file>weatherIcons/night/LightRain.png</file>
+        <file>weatherIcons/night/LightSnow.png</file>
+        <file>weatherIcons/night/ModerateRain.png</file>
+        <file>weatherIcons/night/Sandstorm.png</file>
+        <file>weatherIcons/night/Shadow.png</file>
+        <file>weatherIcons/night/Sunny.png</file>
+        <file>weatherIcons/night/thunder shower.png</file>
+        <file>weatherIcons/night/Thunderstorm.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,3293 @@
+[
+    {
+        "id": 1,
+        "pid": 0,
+        "city_code": "101090100",
+        "city_name": "河北",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 2,
+        "pid": 1,
+        "city_code": "101090101",
+        "city_name": "石家庄",
+        "post_code": "050000",
+        "area_code": "0311",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 3,
+        "pid": 1,
+        "city_code": "101090201",
+        "city_name": "保定",
+        "post_code": "071000",
+        "area_code": "0312",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 4,
+        "pid": 1,
+        "city_code": "101090501",
+        "city_name": "唐山",
+        "post_code": "063000",
+        "area_code": "0315",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 5,
+        "pid": 1,
+        "city_code": "101091001",
+        "city_name": "邯郸",
+        "post_code": "056000",
+        "area_code": "0310",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 6,
+        "pid": 1,
+        "city_code": "101090801",
+        "city_name": "承德",
+        "post_code": "067000",
+        "area_code": "0314",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 7,
+        "pid": 1,
+        "city_code": "101090701",
+        "city_name": "沧州",
+        "post_code": "061000",
+        "area_code": "0317",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 8,
+        "pid": 1,
+        "city_code": "101090901",
+        "city_name": "秦皇岛",
+        "post_code": "066000",
+        "area_code": "0335",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 9,
+        "pid": 1,
+        "city_code": "101090301",
+        "city_name": "张家口",
+        "post_code": "075000",
+        "area_code": "0313",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 10,
+        "pid": 1,
+        "city_code": "101091101",
+        "city_name": "廊坊",
+        "post_code": "065000",
+        "area_code": "0316",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 11,
+        "pid": 1,
+        "city_code": "101090601",
+        "city_name": "邢台",
+        "post_code": "054000",
+        "area_code": "0319",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 12,
+        "pid": 1,
+        "city_code": "101091003",
+        "city_name": "衡水",
+        "post_code": "053000",
+        "area_code": "0318",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 13,
+        "pid": 0,
+        "city_code": "101100100",
+        "city_name": "山西",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 14,
+        "pid": 13,
+        "city_code": "101100101",
+        "city_name": "太原",
+        "post_code": "030000",
+        "area_code": "0351",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 15,
+        "pid": 13,
+        "city_code": "101100501",
+        "city_name": "晋城",
+        "post_code": "048000",
+        "area_code": "0356",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 16,
+        "pid": 13,
+        "city_code": "101100201",
+        "city_name": "大同",
+        "post_code": "037000",
+        "area_code": "0352",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 17,
+        "pid": 13,
+        "city_code": "101100601",
+        "city_name": "临汾",
+        "post_code": "041000",
+        "area_code": "0357",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 18,
+        "pid": 13,
+        "city_code": "101100401",
+        "city_name": "晋中",
+        "post_code": "030600",
+        "area_code": "0354",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 19,
+        "pid": 13,
+        "city_code": "101101100",
+        "city_name": "吕梁",
+        "post_code": "033000",
+        "area_code": "0358",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 20,
+        "pid": 13,
+        "city_code": "101100301",
+        "city_name": "阳泉",
+        "post_code": "045000",
+        "area_code": "0353",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 21,
+        "pid": 13,
+        "city_code": "101100901",
+        "city_name": "朔州",
+        "post_code": "036000",
+        "area_code": "0349",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 22,
+        "pid": 13,
+        "city_code": "101101001",
+        "city_name": "运城",
+        "post_code": "044000",
+        "area_code": "0359",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 23,
+        "pid": 13,
+        "city_code": "101100701",
+        "city_name": "长治",
+        "post_code": "046000",
+        "area_code": "0355",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 24,
+        "pid": 13,
+        "city_code": "101100801",
+        "city_name": "忻州",
+        "post_code": "034000",
+        "area_code": "0350",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 25,
+        "pid": 0,
+        "city_code": "101080100",
+        "city_name": "内蒙古",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 26,
+        "pid": 25,
+        "city_code": "101080101",
+        "city_name": "呼和浩特",
+        "post_code": "010000",
+        "area_code": "0471",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 27,
+        "pid": 25,
+        "city_code": "101080201",
+        "city_name": "包头",
+        "post_code": "014000",
+        "area_code": "0472",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 28,
+        "pid": 25,
+        "city_code": "101080601",
+        "city_name": "赤峰",
+        "post_code": "024000",
+        "area_code": "0476",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 29,
+        "pid": 25,
+        "city_code": "101080701",
+        "city_name": "通辽",
+        "post_code": "028000",
+        "area_code": "0475",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 30,
+        "pid": 25,
+        "city_code": "101080801",
+        "city_name": "鄂尔多斯",
+        "post_code": "017000",
+        "area_code": "0477",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 31,
+        "pid": 25,
+        "city_code": "101081201",
+        "city_name": "乌兰察布",
+        "post_code": "012000",
+        "area_code": "0474",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 32,
+        "pid": 25,
+        "city_code": "101081013",
+        "city_name": "巴彦淖尔",
+        "post_code": "015000",
+        "area_code": "0478",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 33,
+        "pid": 25,
+        "city_code": "101081101",
+        "city_name": "乌海",
+        "post_code": "016000",
+        "area_code": "0473",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 34,
+        "pid": 25,
+        "city_code": "101081010",
+        "city_name": "呼伦贝尔",
+        "post_code": "021000",
+        "area_code": "0470",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 35,
+        "pid": 25,
+        "city_code": "101081108",
+        "city_name": "兴安盟",
+        "post_code": "137400",
+        "area_code": "0482",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 36,
+        "pid": 25,
+        "city_code": "101081109",
+        "city_name": "锡林郭勒盟",
+        "post_code": "026000",
+        "area_code": "0479",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 37,
+        "pid": 25,
+        "city_code": "101081112",
+        "city_name": "阿拉善盟",
+        "post_code": "750300",
+        "area_code": "0483",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 38,
+        "pid": 0,
+        "city_code": "101070100",
+        "city_name": "辽宁",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 39,
+        "pid": 38,
+        "city_code": "101070101",
+        "city_name": "沈阳",
+        "post_code": "110000",
+        "area_code": "024",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 40,
+        "pid": 38,
+        "city_code": "101070201",
+        "city_name": "大连",
+        "post_code": "116000",
+        "area_code": "0411",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 41,
+        "pid": 38,
+        "city_code": "101070301",
+        "city_name": "鞍山",
+        "post_code": "114000",
+        "area_code": "0412",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 42,
+        "pid": 38,
+        "city_code": "101070401",
+        "city_name": "抚顺",
+        "post_code": "113000",
+        "area_code": "0413",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 43,
+        "pid": 38,
+        "city_code": "101070501",
+        "city_name": "本溪",
+        "post_code": "117000",
+        "area_code": "0414",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 44,
+        "pid": 38,
+        "city_code": "101070601",
+        "city_name": "丹东",
+        "post_code": "118000",
+        "area_code": "0415",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 45,
+        "pid": 38,
+        "city_code": "101070701",
+        "city_name": "锦州",
+        "post_code": "121000",
+        "area_code": "0416",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 46,
+        "pid": 38,
+        "city_code": "101070801",
+        "city_name": "营口",
+        "post_code": "115000",
+        "area_code": "0417",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 47,
+        "pid": 38,
+        "city_code": "101070901",
+        "city_name": "阜新",
+        "post_code": "123000",
+        "area_code": "0418",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 48,
+        "pid": 38,
+        "city_code": "101071001",
+        "city_name": "辽阳",
+        "post_code": "111000",
+        "area_code": "0419",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 49,
+        "pid": 38,
+        "city_code": "101071101",
+        "city_name": "盘锦",
+        "post_code": "124000",
+        "area_code": "0427",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 50,
+        "pid": 38,
+        "city_code": "101071201",
+        "city_name": "铁岭",
+        "post_code": "112000",
+        "area_code": "0410",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 51,
+        "pid": 38,
+        "city_code": "101071301",
+        "city_name": "朝阳",
+        "post_code": "122000",
+        "area_code": "0421",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 52,
+        "pid": 38,
+        "city_code": "101071401",
+        "city_name": "葫芦岛",
+        "post_code": "125000",
+        "area_code": "0429",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 53,
+        "pid": 0,
+        "city_code": "101060100",
+        "city_name": "吉林",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 54,
+        "pid": 53,
+        "city_code": "101060101",
+        "city_name": "长春",
+        "post_code": "130000",
+        "area_code": "0431",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 55,
+        "pid": 53,
+        "city_code": "101060201",
+        "city_name": "吉林",
+        "post_code": "132000",
+        "area_code": "0432",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 56,
+        "pid": 53,
+        "city_code": "101060301",
+        "city_name": "四平",
+        "post_code": "136000",
+        "area_code": "0434",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 57,
+        "pid": 53,
+        "city_code": "101060401",
+        "city_name": "辽源",
+        "post_code": "136200",
+        "area_code": "0437",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 58,
+        "pid": 53,
+        "city_code": "101060501",
+        "city_name": "通化",
+        "post_code": "134000",
+        "area_code": "0435",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 59,
+        "pid": 53,
+        "city_code": "101060901",
+        "city_name": "白山",
+        "post_code": "134300",
+        "area_code": "0439",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 60,
+        "pid": 53,
+        "city_code": "101060601",
+        "city_name": "松原",
+        "post_code": "138000",
+        "area_code": "0438",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 61,
+        "pid": 53,
+        "city_code": "101060601",
+        "city_name": "白城",
+        "post_code": "137000",
+        "area_code": "0436",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 62,
+        "pid": 53,
+        "city_code": "101060801",
+        "city_name": "延边朝鲜族自治州",
+        "post_code": "133000",
+        "area_code": "0433",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 63,
+        "pid": 0,
+        "city_code": "101050100",
+        "city_name": "黑龙江",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 64,
+        "pid": 63,
+        "city_code": "101050101",
+        "city_name": "哈尔滨",
+        "post_code": "150000",
+        "area_code": "0451",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 65,
+        "pid": 63,
+        "city_code": "101050201",
+        "city_name": "齐齐哈尔",
+        "post_code": "161000",
+        "area_code": "0452",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 66,
+        "pid": 63,
+        "city_code": "101050301",
+        "city_name": "牡丹江",
+        "post_code": "157000",
+        "area_code": "0453",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 67,
+        "pid": 63,
+        "city_code": "101050401",
+        "city_name": "佳木斯",
+        "post_code": "154000",
+        "area_code": "0454",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 68,
+        "pid": 63,
+        "city_code": "101050501",
+        "city_name": "绥化",
+        "post_code": "152000",
+        "area_code": "0455",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 69,
+        "pid": 63,
+        "city_code": "101050601",
+        "city_name": "黑河",
+        "post_code": "164300",
+        "area_code": "0456",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 70,
+        "pid": 63,
+        "city_code": "101050701",
+        "city_name": "大兴安岭地区",
+        "post_code": "165000",
+        "area_code": "0457",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 71,
+        "pid": 63,
+        "city_code": "101050801",
+        "city_name": "伊春",
+        "post_code": "153000",
+        "area_code": "0458",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 72,
+        "pid": 63,
+        "city_code": "101050901",
+        "city_name": "大庆",
+        "post_code": "163000",
+        "area_code": "0459",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 73,
+        "pid": 63,
+        "city_code": "101051001",
+        "city_name": "七台河",
+        "post_code": "154600",
+        "area_code": "0464",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 74,
+        "pid": 63,
+        "city_code": "101051101",
+        "city_name": "鸡西",
+        "post_code": "158100",
+        "area_code": "0467",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 75,
+        "pid": 63,
+        "city_code": "101051201",
+        "city_name": "鹤岗",
+        "post_code": "154100",
+        "area_code": "0468",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 76,
+        "pid": 63,
+        "city_code": "101051301",
+        "city_name": "双鸭山",
+        "post_code": "155100",
+        "area_code": "0469",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 77,
+        "pid": 0,
+        "city_code": "101190100",
+        "city_name": "江苏",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 78,
+        "pid": 77,
+        "city_code": "101190101",
+        "city_name": "南京",
+        "post_code": "210000",
+        "area_code": "025",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 79,
+        "pid": 77,
+        "city_code": "101190201",
+        "city_name": "无锡",
+        "post_code": "214000",
+        "area_code": "0510",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 80,
+        "pid": 77,
+        "city_code": "101190801",
+        "city_name": "徐州",
+        "post_code": "221000",
+        "area_code": "0516",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 81,
+        "pid": 77,
+        "city_code": "101190901",
+        "city_name": "常州",
+        "post_code": "213000",
+        "area_code": "0519",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 82,
+        "pid": 77,
+        "city_code": "101190401",
+        "city_name": "苏州",
+        "post_code": "215000",
+        "area_code": "0512",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 83,
+        "pid": 77,
+        "city_code": "101190501",
+        "city_name": "南通",
+        "post_code": "226000",
+        "area_code": "0513",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 84,
+        "pid": 77,
+        "city_code": "101191001",
+        "city_name": "连云港",
+        "post_code": "222000",
+        "area_code": "0518",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 85,
+        "pid": 77,
+        "city_code": "101190601",
+        "city_name": "淮安",
+        "post_code": "223000",
+        "area_code": "0517",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 86,
+        "pid": 77,
+        "city_code": "101190701",
+        "city_name": "盐城",
+        "post_code": "224000",
+        "area_code": "0515",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 87,
+        "pid": 77,
+        "city_code": "101190301",
+        "city_name": "扬州",
+        "post_code": "225000",
+        "area_code": "0514",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 88,
+        "pid": 77,
+        "city_code": "101191101",
+        "city_name": "镇江",
+        "post_code": "212000",
+        "area_code": "0511",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 89,
+        "pid": 77,
+        "city_code": "101191201",
+        "city_name": "泰州",
+        "post_code": "225300",
+        "area_code": "0523",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 90,
+        "pid": 77,
+        "city_code": "101191301",
+        "city_name": "宿迁",
+        "post_code": "223800",
+        "area_code": "0527",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 91,
+        "pid": 0,
+        "city_code": "101210100",
+        "city_name": "浙江",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 92,
+        "pid": 91,
+        "city_code": "101210101",
+        "city_name": "杭州",
+        "post_code": "310000",
+        "area_code": "0571",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 93,
+        "pid": 91,
+        "city_code": "101210401",
+        "city_name": "宁波",
+        "post_code": "315000",
+        "area_code": "0574",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 94,
+        "pid": 91,
+        "city_code": "101210701",
+        "city_name": "温州",
+        "post_code": "325000",
+        "area_code": "0577",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 95,
+        "pid": 91,
+        "city_code": "101210301",
+        "city_name": "嘉兴",
+        "post_code": "314000",
+        "area_code": "0573",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 96,
+        "pid": 91,
+        "city_code": "101210201",
+        "city_name": "湖州",
+        "post_code": "313000",
+        "area_code": "0572",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 97,
+        "pid": 91,
+        "city_code": "101210501",
+        "city_name": "绍兴",
+        "post_code": "312000",
+        "area_code": "0575",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 98,
+        "pid": 91,
+        "city_code": "101210901",
+        "city_name": "金华",
+        "post_code": "321000",
+        "area_code": "0579",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 99,
+        "pid": 91,
+        "city_code": "101211001",
+        "city_name": "衢州",
+        "post_code": "324000",
+        "area_code": "0570",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 100,
+        "pid": 91,
+        "city_code": "101211101",
+        "city_name": "舟山",
+        "post_code": "316000",
+        "area_code": "0580",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 101,
+        "pid": 91,
+        "city_code": "101210601",
+        "city_name": "台州",
+        "post_code": "318000",
+        "area_code": "0576",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 102,
+        "pid": 91,
+        "city_code": "101210801",
+        "city_name": "丽水",
+        "post_code": "323000",
+        "area_code": "0578",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 103,
+        "pid": 0,
+        "city_code": "101220100",
+        "city_name": "安徽",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 104,
+        "pid": 103,
+        "city_code": "101220101",
+        "city_name": "合肥",
+        "post_code": "230000",
+        "area_code": "0551",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 105,
+        "pid": 103,
+        "city_code": "101221201",
+        "city_name": "淮北",
+        "post_code": "235000",
+        "area_code": "0561",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 106,
+        "pid": 103,
+        "city_code": "101220901",
+        "city_name": "亳州",
+        "post_code": "236800",
+        "area_code": "0558",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 107,
+        "pid": 103,
+        "city_code": "101220701",
+        "city_name": "宿州",
+        "post_code": "234000",
+        "area_code": "0557",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 108,
+        "pid": 103,
+        "city_code": "101220201",
+        "city_name": "蚌埠",
+        "post_code": "233000",
+        "area_code": "0552",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 109,
+        "pid": 103,
+        "city_code": "101220801",
+        "city_name": "阜阳",
+        "post_code": "236000",
+        "area_code": "0558",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 110,
+        "pid": 103,
+        "city_code": "101220401",
+        "city_name": "淮南",
+        "post_code": "232000",
+        "area_code": "0554",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 111,
+        "pid": 103,
+        "city_code": "101221101",
+        "city_name": "滁州",
+        "post_code": "239000",
+        "area_code": "0550",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 112,
+        "pid": 103,
+        "city_code": "101221401",
+        "city_name": "六安",
+        "post_code": "237000",
+        "area_code": "0564",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 113,
+        "pid": 103,
+        "city_code": "101220501",
+        "city_name": "马鞍山",
+        "post_code": "243000",
+        "area_code": "0555",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 114,
+        "pid": 103,
+        "city_code": "101220301",
+        "city_name": "芜湖",
+        "post_code": "241000",
+        "area_code": "0553",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 115,
+        "pid": 103,
+        "city_code": "101221301",
+        "city_name": "宣城",
+        "post_code": "242000",
+        "area_code": "0563",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 116,
+        "pid": 103,
+        "city_code": "101221001",
+        "city_name": "铜陵",
+        "post_code": "244000",
+        "area_code": "0562",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 117,
+        "pid": 103,
+        "city_code": "101221501",
+        "city_name": "池州",
+        "post_code": "247100",
+        "area_code": "0566",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 118,
+        "pid": 103,
+        "city_code": "101220601",
+        "city_name": "安庆",
+        "post_code": "246000",
+        "area_code": "0556",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 119,
+        "pid": 103,
+        "city_code": "101221001",
+        "city_name": "黄山",
+        "post_code": "245000",
+        "area_code": "0559",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 120,
+        "pid": 0,
+        "city_code": "101230100",
+        "city_name": "福建",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 121,
+        "pid": 120,
+        "city_code": "101230101",
+        "city_name": "福州",
+        "post_code": "350000",
+        "area_code": "0591",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 122,
+        "pid": 120,
+        "city_code": "101230201",
+        "city_name": "厦门",
+        "post_code": "361000",
+        "area_code": "0592",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 123,
+        "pid": 120,
+        "city_code": "101230601",
+        "city_name": "漳州",
+        "post_code": "363000",
+        "area_code": "0596",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 124,
+        "pid": 120,
+        "city_code": "101230501",
+        "city_name": "泉州",
+        "post_code": "362000",
+        "area_code": "0595",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 125,
+        "pid": 120,
+        "city_code": "101230801",
+        "city_name": "三明",
+        "post_code": "365000",
+        "area_code": "0598",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 126,
+        "pid": 120,
+        "city_code": "101230401",
+        "city_name": "莆田",
+        "post_code": "351100",
+        "area_code": "0594",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 127,
+        "pid": 120,
+        "city_code": "101230901",
+        "city_name": "南平",
+        "post_code": "353000",
+        "area_code": "0599",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 128,
+        "pid": 120,
+        "city_code": "101230701",
+        "city_name": "龙岩",
+        "post_code": "364000",
+        "area_code": "0597",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 129,
+        "pid": 120,
+        "city_code": "101230301",
+        "city_name": "宁德",
+        "post_code": "352000",
+        "area_code": "0593",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 130,
+        "pid": 0,
+        "city_code": "101240100",
+        "city_name": "江西",
+        "post_code": "null",
+        "area_code": "null",
+        "ctime": "null"
+    },
+    {
+        "id": 131,
+        "pid": 130,
+        "city_code": "101240101",
+        "city_name": "南昌",
+        "post_code": "330000",
+        "area_code": "0791",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 132,
+        "pid": 130,
+        "city_code": "101240201",
+        "city_name": "九江",
+        "post_code": "332000",
+        "area_code": "0792",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 133,
+        "pid": 130,
+        "city_code": "101240701",
+        "city_name": "赣州",
+        "post_code": "341000",
+        "area_code": "0797",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 134,
+        "pid": 130,
+        "city_code": "101240901",
+        "city_name": "吉安",
+        "post_code": "343000",
+        "area_code": "0796",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 135,
+        "pid": 130,
+        "city_code": "101240501",
+        "city_name": "宜春",
+        "post_code": "336000",
+        "area_code": "0795",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 136,
+        "pid": 130,
+        "city_code": "101240401",
+        "city_name": "抚州",
+        "post_code": "344000",
+        "area_code": "0794",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 137,
+        "pid": 130,
+        "city_code": "101240301",
+        "city_name": "上饶",
+        "post_code": "334000",
+        "area_code": "0793",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 138,
+        "pid": 130,
+        "city_code": "101241101",
+        "city_name": "萍乡",
+        "post_code": "337000",
+        "area_code": "0799",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 139,
+        "pid": 130,
+        "city_code": "101241001",
+        "city_name": "新余",
+        "post_code": "338000",
+        "area_code": "0790",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 140,
+        "pid": 130,
+        "city_code": "101240801",
+        "city_name": "鹰潭",
+        "post_code": "335000",
+        "area_code": "0701",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+        "id": 141,
+        "pid": 130,
+        "city_code": "101240601",
+        "city_name": "景德镇",
+        "post_code": "333000",
+        "area_code": "0798",
+        "ctime": "2026-01-29 10:00:00"
+    },
+    {
+    "id": 142,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "山东",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 143,
+    "pid": 142,
+    "city_code": "101120101",
+    "city_name": "济南",
+    "post_code": "250000",
+    "area_code": "0531",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 144,
+    "pid": 142,
+    "city_code": "101120201",
+    "city_name": "青岛",
+    "post_code": "266000",
+    "area_code": "0532",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 145,
+    "pid": 142,
+    "city_code": "101120301",
+    "city_name": "淄博",
+    "post_code": "255000",
+    "area_code": "0533",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 146,
+    "pid": 142,
+    "city_code": "101120401",
+    "city_name": "枣庄",
+    "post_code": "277000",
+    "area_code": "0632",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 147,
+    "pid": 142,
+    "city_code": "101120501",
+    "city_name": "东营",
+    "post_code": "257000",
+    "area_code": "0546",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 148,
+    "pid": 142,
+    "city_code": "101120601",
+    "city_name": "烟台",
+    "post_code": "264000",
+    "area_code": "0535",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 149,
+    "pid": 142,
+    "city_code": "101120701",
+    "city_name": "潍坊",
+    "post_code": "261000",
+    "area_code": "0536",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 150,
+    "pid": 142,
+    "city_code": "101120801",
+    "city_name": "济宁",
+    "post_code": "272000",
+    "area_code": "0537",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 151,
+    "pid": 142,
+    "city_code": "101120901",
+    "city_name": "泰安",
+    "post_code": "271000",
+    "area_code": "0538",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 152,
+    "pid": 142,
+    "city_code": "101121001",
+    "city_name": "威海",
+    "post_code": "264200",
+    "area_code": "0631",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 153,
+    "pid": 142,
+    "city_code": "101121101",
+    "city_name": "日照",
+    "post_code": "276800",
+    "area_code": "0633",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 154,
+    "pid": 142,
+    "city_code": "101121201",
+    "city_name": "临沂",
+    "post_code": "276000",
+    "area_code": "0539",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 155,
+    "pid": 142,
+    "city_code": "101121301",
+    "city_name": "德州",
+    "post_code": "253000",
+    "area_code": "0534",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 156,
+    "pid": 142,
+    "city_code": "101121401",
+    "city_name": "聊城",
+    "post_code": "252000",
+    "area_code": "0635",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 157,
+    "pid": 142,
+    "city_code": "101121501",
+    "city_name": "滨州",
+    "post_code": "256600",
+    "area_code": "0543",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 158,
+    "pid": 142,
+    "city_code": "101121601",
+    "city_name": "菏泽",
+    "post_code": "274000",
+    "area_code": "0530",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 159,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "河南",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 160,
+    "pid": 159,
+    "city_code": "101180101",
+    "city_name": "郑州",
+    "post_code": "450000",
+    "area_code": "0371",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 161,
+    "pid": 159,
+    "city_code": "101180201",
+    "city_name": "开封",
+    "post_code": "475000",
+    "area_code": "0371",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 162,
+    "pid": 159,
+    "city_code": "101180301",
+    "city_name": "洛阳",
+    "post_code": "471000",
+    "area_code": "0379",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 163,
+    "pid": 159,
+    "city_code": "101180401",
+    "city_name": "平顶山",
+    "post_code": "467000",
+    "area_code": "0375",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 164,
+    "pid": 159,
+    "city_code": "101180501",
+    "city_name": "安阳",
+    "post_code": "455000",
+    "area_code": "0372",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 165,
+    "pid": 159,
+    "city_code": "101180601",
+    "city_name": "鹤壁",
+    "post_code": "458000",
+    "area_code": "0392",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 166,
+    "pid": 159,
+    "city_code": "101180701",
+    "city_name": "新乡",
+    "post_code": "453000",
+    "area_code": "0373",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 167,
+    "pid": 159,
+    "city_code": "101180801",
+    "city_name": "焦作",
+    "post_code": "454000",
+    "area_code": "0391",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 168,
+    "pid": 159,
+    "city_code": "101180901",
+    "city_name": "濮阳",
+    "post_code": "457000",
+    "area_code": "0393",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 169,
+    "pid": 159,
+    "city_code": "101181001",
+    "city_name": "许昌",
+    "post_code": "461000",
+    "area_code": "0374",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 170,
+    "pid": 159,
+    "city_code": "101181101",
+    "city_name": "漯河",
+    "post_code": "462000",
+    "area_code": "0395",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 171,
+    "pid": 159,
+    "city_code": "101181201",
+    "city_name": "三门峡",
+    "post_code": "472000",
+    "area_code": "0398",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 172,
+    "pid": 159,
+    "city_code": "101181301",
+    "city_name": "南阳",
+    "post_code": "473000",
+    "area_code": "0377",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 173,
+    "pid": 159,
+    "city_code": "101181401",
+    "city_name": "商丘",
+    "post_code": "476000",
+    "area_code": "0370",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 174,
+    "pid": 159,
+    "city_code": "101181501",
+    "city_name": "信阳",
+    "post_code": "464000",
+    "area_code": "0376",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 175,
+    "pid": 159,
+    "city_code": "101181601",
+    "city_name": "周口",
+    "post_code": "466000",
+    "area_code": "0394",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 176,
+    "pid": 159,
+    "city_code": "101181701",
+    "city_name": "驻马店",
+    "post_code": "463000",
+    "area_code": "0396",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 177,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "湖北",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 178,
+    "pid": 177,
+    "city_code": "101200101",
+    "city_name": "武汉",
+    "post_code": "430000",
+    "area_code": "027",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 179,
+    "pid": 177,
+    "city_code": "101200301",
+    "city_name": "黄石",
+    "post_code": "435000",
+    "area_code": "0714",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 180,
+    "pid": 177,
+    "city_code": "101200401",
+    "city_name": "十堰",
+    "post_code": "442000",
+    "area_code": "0719",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 181,
+    "pid": 177,
+    "city_code": "101200701",
+    "city_name": "宜昌",
+    "post_code": "443000",
+    "area_code": "0717",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 182,
+    "pid": 177,
+    "city_code": "101200801",
+    "city_name": "襄阳",
+    "post_code": "441000",
+    "area_code": "0710",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 183,
+    "pid": 177,
+    "city_code": "101200901",
+    "city_name": "鄂州",
+    "post_code": "436000",
+    "area_code": "0711",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 184,
+    "pid": 177,
+    "city_code": "101201001",
+    "city_name": "荆门",
+    "post_code": "448000",
+    "area_code": "0724",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 185,
+    "pid": 177,
+    "city_code": "101200601",
+    "city_name": "孝感",
+    "post_code": "432000",
+    "area_code": "0712",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 186,
+    "pid": 177,
+    "city_code": "101200501",
+    "city_name": "荆州",
+    "post_code": "434000",
+    "area_code": "0716",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 187,
+    "pid": 177,
+    "city_code": "101201101",
+    "city_name": "黄冈",
+    "post_code": "438000",
+    "area_code": "0713",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 188,
+    "pid": 177,
+    "city_code": "101201201",
+    "city_name": "咸宁",
+    "post_code": "437000",
+    "area_code": "0715",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 189,
+    "pid": 177,
+    "city_code": "101201301",
+    "city_name": "随州",
+    "post_code": "441300",
+    "area_code": "0722",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 190,
+    "pid": 177,
+    "city_code": "101201401",
+    "city_name": "恩施土家族苗族自治州",
+    "post_code": "445000",
+    "area_code": "0718",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 191,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "湖南",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 192,
+    "pid": 191,
+    "city_code": "101250101",
+    "city_name": "长沙",
+    "post_code": "410000",
+    "area_code": "0731",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 193,
+    "pid": 191,
+    "city_code": "101250201",
+    "city_name": "株洲",
+    "post_code": "412000",
+    "area_code": "0733",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 194,
+    "pid": 191,
+    "city_code": "101250301",
+    "city_name": "湘潭",
+    "post_code": "411100",
+    "area_code": "0732",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 195,
+    "pid": 191,
+    "city_code": "101250401",
+    "city_name": "衡阳",
+    "post_code": "421000",
+    "area_code": "0734",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 196,
+    "pid": 191,
+    "city_code": "101250501",
+    "city_name": "邵阳",
+    "post_code": "422000",
+    "area_code": "0739",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 197,
+    "pid": 191,
+    "city_code": "101250601",
+    "city_name": "岳阳",
+    "post_code": "414000",
+    "area_code": "0730",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 198,
+    "pid": 191,
+    "city_code": "101250701",
+    "city_name": "常德",
+    "post_code": "415000",
+    "area_code": "0736",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 199,
+    "pid": 191,
+    "city_code": "101250801",
+    "city_name": "张家界",
+    "post_code": "427000",
+    "area_code": "0744",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 200,
+    "pid": 191,
+    "city_code": "101250901",
+    "city_name": "益阳",
+    "post_code": "413000",
+    "area_code": "0737",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 201,
+    "pid": 191,
+    "city_code": "101251001",
+    "city_name": "郴州",
+    "post_code": "423000",
+    "area_code": "0735",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 202,
+    "pid": 191,
+    "city_code": "101251101",
+    "city_name": "永州",
+    "post_code": "425000",
+    "area_code": "0746",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 203,
+    "pid": 191,
+    "city_code": "101251201",
+    "city_name": "怀化",
+    "post_code": "418000",
+    "area_code": "0745",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 204,
+    "pid": 191,
+    "city_code": "101251301",
+    "city_name": "娄底",
+    "post_code": "417000",
+    "area_code": "0738",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 205,
+    "pid": 191,
+    "city_code": "101251401",
+    "city_name": "湘西土家族苗族自治州",
+    "post_code": "416000",
+    "area_code": "0743",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 206,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "广东",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 207,
+    "pid": 206,
+    "city_code": "101280101",
+    "city_name": "广州",
+    "post_code": "510000",
+    "area_code": "020",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 208,
+    "pid": 206,
+    "city_code": "101280601",
+    "city_name": "深圳",
+    "post_code": "518000",
+    "area_code": "0755",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 209,
+    "pid": 206,
+    "city_code": "101281501",
+    "city_name": "珠海",
+    "post_code": "519000",
+    "area_code": "0756",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 210,
+    "pid": 206,
+    "city_code": "101280501",
+    "city_name": "汕头",
+    "post_code": "515000",
+    "area_code": "0754",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 211,
+    "pid": 206,
+    "city_code": "101280801",
+    "city_name": "佛山",
+    "post_code": "528000",
+    "area_code": "0757",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 212,
+    "pid": 206,
+    "city_code": "101281101",
+    "city_name": "韶关",
+    "post_code": "512000",
+    "area_code": "0751",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 213,
+    "pid": 206,
+    "city_code": "101280301",
+    "city_name": "湛江",
+    "post_code": "524000",
+    "area_code": "0759",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 214,
+    "pid": 206,
+    "city_code": "101280901",
+    "city_name": "肇庆",
+    "post_code": "526000",
+    "area_code": "0758",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 215,
+    "pid": 206,
+    "city_code": "101281401",
+    "city_name": "江门",
+    "post_code": "529000",
+    "area_code": "0750",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 216,
+    "pid": 206,
+    "city_code": "101280401",
+    "city_name": "茂名",
+    "post_code": "525000",
+    "area_code": "0668",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 217,
+    "pid": 206,
+    "city_code": "101281301",
+    "city_name": "惠州",
+    "post_code": "516000",
+    "area_code": "0752",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 218,
+    "pid": 206,
+    "city_code": "101280701",
+    "city_name": "梅州",
+    "post_code": "514000",
+    "area_code": "0753",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 219,
+    "pid": 206,
+    "city_code": "101281201",
+    "city_name": "汕尾",
+    "post_code": "516600",
+    "area_code": "0660",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 220,
+    "pid": 206,
+    "city_code": "101281601",
+    "city_name": "河源",
+    "post_code": "517000",
+    "area_code": "0762",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 221,
+    "pid": 206,
+    "city_code": "101280201",
+    "city_name": "阳江",
+    "post_code": "529500",
+    "area_code": "0662",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 222,
+    "pid": 206,
+    "city_code": "101281001",
+    "city_name": "清远",
+    "post_code": "511500",
+    "area_code": "0763",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 223,
+    "pid": 206,
+    "city_code": "101281901",
+    "city_name": "东莞",
+    "post_code": "523000",
+    "area_code": "0769",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 224,
+    "pid": 206,
+    "city_code": "101281801",
+    "city_name": "中山",
+    "post_code": "528400",
+    "area_code": "0760",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 225,
+    "pid": 206,
+    "city_code": "101281701",
+    "city_name": "潮州",
+    "post_code": "521000",
+    "area_code": "0768",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 226,
+    "pid": 206,
+    "city_code": "101282001",
+    "city_name": "揭阳",
+    "post_code": "522000",
+    "area_code": "0663",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 227,
+    "pid": 206,
+    "city_code": "101282101",
+    "city_name": "云浮",
+    "post_code": "527300",
+    "area_code": "0766",
+    "ctime": "2026-01-29 10:00:00"
+},{
+    "id": 228,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "广西",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 229,
+    "pid": 228,
+    "city_code": "101300101",
+    "city_name": "南宁",
+    "post_code": "530000",
+    "area_code": "0771",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 230,
+    "pid": 228,
+    "city_code": "101300501",
+    "city_name": "柳州",
+    "post_code": "545000",
+    "area_code": "0772",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 231,
+    "pid": 228,
+    "city_code": "101301001",
+    "city_name": "桂林",
+    "post_code": "541000",
+    "area_code": "0773",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 232,
+    "pid": 228,
+    "city_code": "101300301",
+    "city_name": "梧州",
+    "post_code": "543000",
+    "area_code": "0774",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 233,
+    "pid": 228,
+    "city_code": "101300801",
+    "city_name": "北海",
+    "post_code": "536000",
+    "area_code": "0779",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 234,
+    "pid": 228,
+    "city_code": "101301301",
+    "city_name": "防城港",
+    "post_code": "538000",
+    "area_code": "0770",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 235,
+    "pid": 228,
+    "city_code": "101301101",
+    "city_name": "钦州",
+    "post_code": "535000",
+    "area_code": "0777",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 236,
+    "pid": 228,
+    "city_code": "101300601",
+    "city_name": "贵港",
+    "post_code": "537100",
+    "area_code": "0775",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 237,
+    "pid": 228,
+    "city_code": "101300901",
+    "city_name": "玉林",
+    "post_code": "537000",
+    "area_code": "0775",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 238,
+    "pid": 228,
+    "city_code": "101301201",
+    "city_name": "百色",
+    "post_code": "533000",
+    "area_code": "0776",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 239,
+    "pid": 228,
+    "city_code": "101301401",
+    "city_name": "贺州",
+    "post_code": "542800",
+    "area_code": "0774",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 240,
+    "pid": 228,
+    "city_code": "101301501",
+    "city_name": "河池",
+    "post_code": "547000",
+    "area_code": "0778",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 241,
+    "pid": 228,
+    "city_code": "101300401",
+    "city_name": "来宾",
+    "post_code": "546100",
+    "area_code": "0772",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 242,
+    "pid": 228,
+    "city_code": "101300201",
+    "city_name": "崇左",
+    "post_code": "532200",
+    "area_code": "0771",
+    "ctime": "2026-01-29 10:00:00"
+},{
+    "id": 243,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "海南",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 244,
+    "pid": 243,
+    "city_code": "101310101",
+    "city_name": "海口",
+    "post_code": "570100",
+    "area_code": "0898",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 245,
+    "pid": 243,
+    "city_code": "101310201",
+    "city_name": "三亚",
+    "post_code": "572000",
+    "area_code": "0898",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 246,
+    "pid": 243,
+    "city_code": "101310222",
+    "city_name": "儋州",
+    "post_code": "571700",
+    "area_code": "0898",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 247,
+    "pid": 243,
+    "city_code": "101310206",
+    "city_name": "三沙",
+    "post_code": "573100",
+    "area_code": "0898",
+    "ctime": "2026-01-29 10:00:00"
+},{
+    "id": 248,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "四川",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 249,
+    "pid": 248,
+    "city_code": "101270101",
+    "city_name": "成都",
+    "post_code": "610000",
+    "area_code": "028",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 250,
+    "pid": 248,
+    "city_code": "101270401",
+    "city_name": "自贡",
+    "post_code": "643000",
+    "area_code": "0813",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 251,
+    "pid": 248,
+    "city_code": "101271401",
+    "city_name": "攀枝花",
+    "post_code": "617000",
+    "area_code": "0812",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 252,
+    "pid": 248,
+    "city_code": "101270901",
+    "city_name": "泸州",
+    "post_code": "646000",
+    "area_code": "0830",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 253,
+    "pid": 248,
+    "city_code": "101272101",
+    "city_name": "德阳",
+    "post_code": "618000",
+    "area_code": "0838",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 254,
+    "pid": 248,
+    "city_code": "101270701",
+    "city_name": "绵阳",
+    "post_code": "621000",
+    "area_code": "0816",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 255,
+    "pid": 248,
+    "city_code": "101270801",
+    "city_name": "广元",
+    "post_code": "628000",
+    "area_code": "0839",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 256,
+    "pid": 248,
+    "city_code": "101270201",
+    "city_name": "遂宁",
+    "post_code": "629000",
+    "area_code": "0825",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 257,
+    "pid": 248,
+    "city_code": "101271701",
+    "city_name": "内江",
+    "post_code": "641000",
+    "area_code": "0832",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 258,
+    "pid": 248,
+    "city_code": "101271101",
+    "city_name": "乐山",
+    "post_code": "614000",
+    "area_code": "0833",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 259,
+    "pid": 248,
+    "city_code": "101271501",
+    "city_name": "南充",
+    "post_code": "637000",
+    "area_code": "0817",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 260,
+    "pid": 248,
+    "city_code": "101271601",
+    "city_name": "眉山",
+    "post_code": "620000",
+    "area_code": "028",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 261,
+    "pid": 248,
+    "city_code": "101270501",
+    "city_name": "宜宾",
+    "post_code": "644000",
+    "area_code": "0831",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 262,
+    "pid": 248,
+    "city_code": "101270601",
+    "city_name": "广安",
+    "post_code": "638000",
+    "area_code": "0826",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 263,
+    "pid": 248,
+    "city_code": "101272001",
+    "city_name": "达州",
+    "post_code": "635000",
+    "area_code": "0818",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 264,
+    "pid": 248,
+    "city_code": "101271901",
+    "city_name": "雅安",
+    "post_code": "625000",
+    "area_code": "0835",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 265,
+    "pid": 248,
+    "city_code": "101271301",
+    "city_name": "巴中",
+    "post_code": "636600",
+    "area_code": "0827",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 266,
+    "pid": 248,
+    "city_code": "101271201",
+    "city_name": "资阳",
+    "post_code": "641300",
+    "area_code": "028",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 267,
+    "pid": 248,
+    "city_code": "101271001",
+    "city_name": "阿坝藏族羌族自治州",
+    "post_code": "624000",
+    "area_code": "0837",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 268,
+    "pid": 248,
+    "city_code": "101271801",
+    "city_name": "甘孜藏族自治州",
+    "post_code": "626000",
+    "area_code": "0836",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 269,
+    "pid": 248,
+    "city_code": "101272001",
+    "city_name": "凉山彝族自治州",
+    "post_code": "615000",
+    "area_code": "0834",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 270,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "贵州",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 271,
+    "pid": 270,
+    "city_code": "101260101",
+    "city_name": "贵阳",
+    "post_code": "550000",
+    "area_code": "0851",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 272,
+    "pid": 270,
+    "city_code": "101260801",
+    "city_name": "六盘水",
+    "post_code": "553000",
+    "area_code": "0858",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 273,
+    "pid": 270,
+    "city_code": "101260201",
+    "city_name": "遵义",
+    "post_code": "563000",
+    "area_code": "0851",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 274,
+    "pid": 270,
+    "city_code": "101260301",
+    "city_name": "安顺",
+    "post_code": "561000",
+    "area_code": "0851",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 275,
+    "pid": 270,
+    "city_code": "101260701",
+    "city_name": "毕节",
+    "post_code": "551700",
+    "area_code": "0857",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 276,
+    "pid": 270,
+    "city_code": "101260601",
+    "city_name": "铜仁",
+    "post_code": "554300",
+    "area_code": "0856",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 277,
+    "pid": 270,
+    "city_code": "101260901",
+    "city_name": "黔西南布依族苗族自治州",
+    "post_code": "562400",
+    "area_code": "0859",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 278,
+    "pid": 270,
+    "city_code": "101260501",
+    "city_name": "黔东南苗族侗族自治州",
+    "post_code": "556000",
+    "area_code": "0855",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 279,
+    "pid": 270,
+    "city_code": "101260401",
+    "city_name": "黔南布依族苗族自治州",
+    "post_code": "558000",
+    "area_code": "0854",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 280,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "云南",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 281,
+    "pid": 280,
+    "city_code": "101290101",
+    "city_name": "昆明",
+    "post_code": "650000",
+    "area_code": "0871",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 282,
+    "pid": 280,
+    "city_code": "101290401",
+    "city_name": "曲靖",
+    "post_code": "655000",
+    "area_code": "0874",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 283,
+    "pid": 280,
+    "city_code": "101290701",
+    "city_name": "玉溪",
+    "post_code": "653100",
+    "area_code": "0877",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 284,
+    "pid": 280,
+    "city_code": "101290501",
+    "city_name": "保山",
+    "post_code": "678000",
+    "area_code": "0875",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 285,
+    "pid": 280,
+    "city_code": "101291001",
+    "city_name": "昭通",
+    "post_code": "657000",
+    "area_code": "0870",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 286,
+    "pid": 280,
+    "city_code": "101291401",
+    "city_name": "丽江",
+    "post_code": "674100",
+    "area_code": "0888",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 287,
+    "pid": 280,
+    "city_code": "101290901",
+    "city_name": "普洱",
+    "post_code": "665000",
+    "area_code": "0879",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 288,
+    "pid": 280,
+    "city_code": "101291101",
+    "city_name": "临沧",
+    "post_code": "677000",
+    "area_code": "0883",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 289,
+    "pid": 280,
+    "city_code": "101291501",
+    "city_name": "楚雄彝族自治州",
+    "post_code": "675000",
+    "area_code": "0878",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 290,
+    "pid": 280,
+    "city_code": "101290201",
+    "city_name": "红河哈尼族彝族自治州",
+    "post_code": "661400",
+    "area_code": "0873",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 291,
+    "pid": 280,
+    "city_code": "101290601",
+    "city_name": "文山壮族苗族自治州",
+    "post_code": "663000",
+    "area_code": "0876",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 292,
+    "pid": 280,
+    "city_code": "101291201",
+    "city_name": "西双版纳傣族自治州",
+    "post_code": "666100",
+    "area_code": "0691",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 293,
+    "pid": 280,
+    "city_code": "101291301",
+    "city_name": "大理白族自治州",
+    "post_code": "671000",
+    "area_code": "0872",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 294,
+    "pid": 280,
+    "city_code": "101291601",
+    "city_name": "德宏傣族景颇族自治州",
+    "post_code": "678400",
+    "area_code": "0692",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 295,
+    "pid": 280,
+    "city_code": "101291201",
+    "city_name": "怒江傈僳族自治州",
+    "post_code": "673100",
+    "area_code": "0886",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 296,
+    "pid": 280,
+    "city_code": "101291301",
+    "city_name": "迪庆藏族自治州",
+    "post_code": "674400",
+    "area_code": "0887",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 297,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "西藏",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 298,
+    "pid": 297,
+    "city_code": "101140101",
+    "city_name": "拉萨",
+    "post_code": "850000",
+    "area_code": "0891",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 299,
+    "pid": 297,
+    "city_code": "101140201",
+    "city_name": "日喀则",
+    "post_code": "857000",
+    "area_code": "0892",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 300,
+    "pid": 297,
+    "city_code": "101140501",
+    "city_name": "昌都",
+    "post_code": "854000",
+    "area_code": "0895",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 301,
+    "pid": 297,
+    "city_code": "101140401",
+    "city_name": "林芝",
+    "post_code": "850400",
+    "area_code": "0894",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 302,
+    "pid": 297,
+    "city_code": "101140301",
+    "city_name": "山南",
+    "post_code": "856000",
+    "area_code": "0893",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 303,
+    "pid": 297,
+    "city_code": "101140601",
+    "city_name": "那曲",
+    "post_code": "852000",
+    "area_code": "0896",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 304,
+    "pid": 297,
+    "city_code": "101140701",
+    "city_name": "阿里地区",
+    "post_code": "859000",
+    "area_code": "0897",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 305,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "陕西",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 306,
+    "pid": 305,
+    "city_code": "101110101",
+    "city_name": "西安",
+    "post_code": "710000",
+    "area_code": "029",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 307,
+    "pid": 305,
+    "city_code": "101111001",
+    "city_name": "铜川",
+    "post_code": "727000",
+    "area_code": "0919",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 308,
+    "pid": 305,
+    "city_code": "101110901",
+    "city_name": "宝鸡",
+    "post_code": "721000",
+    "area_code": "0917",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 309,
+    "pid": 305,
+    "city_code": "101110200",
+    "city_name": "咸阳",
+    "post_code": "712000",
+    "area_code": "029",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 310,
+    "pid": 305,
+    "city_code": "101110501",
+    "city_name": "渭南",
+    "post_code": "714000",
+    "area_code": "0913",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 311,
+    "pid": 305,
+    "city_code": "101110300",
+    "city_name": "延安",
+    "post_code": "716000",
+    "area_code": "0911",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 312,
+    "pid": 305,
+    "city_code": "101110801",
+    "city_name": "汉中",
+    "post_code": "723000",
+    "area_code": "0916",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 313,
+    "pid": 305,
+    "city_code": "101110401",
+    "city_name": "榆林",
+    "post_code": "719000",
+    "area_code": "0912",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 314,
+    "pid": 305,
+    "city_code": "101110701",
+    "city_name": "安康",
+    "post_code": "725000",
+    "area_code": "0915",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 315,
+    "pid": 305,
+    "city_code": "101110601",
+    "city_name": "商洛",
+    "post_code": "726000",
+    "area_code": "0914",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 316,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "甘肃",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 317,
+    "pid": 316,
+    "city_code": "101160101",
+    "city_name": "兰州",
+    "post_code": "730000",
+    "area_code": "0931",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 318,
+    "pid": 316,
+    "city_code": "101161401",
+    "city_name": "嘉峪关",
+    "post_code": "735100",
+    "area_code": "0937",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 319,
+    "pid": 316,
+    "city_code": "101160801",
+    "city_name": "酒泉",
+    "post_code": "735000",
+    "area_code": "0937",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 320,
+    "pid": 316,
+    "city_code": "101160701",
+    "city_name": "张掖",
+    "post_code": "734000",
+    "area_code": "0936",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 321,
+    "pid": 316,
+    "city_code": "101160601",
+    "city_name": "金昌",
+    "post_code": "737100",
+    "area_code": "0935",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 322,
+    "pid": 316,
+    "city_code": "101160501",
+    "city_name": "武威",
+    "post_code": "733000",
+    "area_code": "0935",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 323,
+    "pid": 316,
+    "city_code": "101161301",
+    "city_name": "白银",
+    "post_code": "730900",
+    "area_code": "0943",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 324,
+    "pid": 316,
+    "city_code": "101160201",
+    "city_name": "定西",
+    "post_code": "743000",
+    "area_code": "0932",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 325,
+    "pid": 316,
+    "city_code": "101160901",
+    "city_name": "天水",
+    "post_code": "741000",
+    "area_code": "0938",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 326,
+    "pid": 316,
+    "city_code": "101160301",
+    "city_name": "陇南",
+    "post_code": "742500",
+    "area_code": "0939",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 327,
+    "pid": 316,
+    "city_code": "101160301",
+    "city_name": "平凉",
+    "post_code": "744000",
+    "area_code": "0933",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 328,
+    "pid": 316,
+    "city_code": "101160401",
+    "city_name": "庆阳",
+    "post_code": "745000",
+    "area_code": "0934",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 329,
+    "pid": 316,
+    "city_code": "101161201",
+    "city_name": "临夏回族自治州",
+    "post_code": "731100",
+    "area_code": "0930",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 330,
+    "pid": 316,
+    "city_code": "101161202",
+    "city_name": "甘南藏族自治州",
+    "post_code": "747000",
+    "area_code": "0941",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 331,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "青海",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 332,
+    "pid": 331,
+    "city_code": "101150101",
+    "city_name": "西宁",
+    "post_code": "810000",
+    "area_code": "0971",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 333,
+    "pid": 331,
+    "city_code": "101150201",
+    "city_name": "海东",
+    "post_code": "810600",
+    "area_code": "0972",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 334,
+    "pid": 331,
+    "city_code": "101150801",
+    "city_name": "海北藏族自治州",
+    "post_code": "812200",
+    "area_code": "0970",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 335,
+    "pid": 331,
+    "city_code": "101150301",
+    "city_name": "黄南藏族自治州",
+    "post_code": "811300",
+    "area_code": "0973",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 336,
+    "pid": 331,
+    "city_code": "101150501",
+    "city_name": "海南藏族自治州",
+    "post_code": "813000",
+    "area_code": "0974",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 337,
+    "pid": 331,
+    "city_code": "101150601",
+    "city_name": "果洛藏族自治州",
+    "post_code": "814000",
+    "area_code": "0975",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 338,
+    "pid": 331,
+    "city_code": "101150701",
+    "city_name": "玉树藏族自治州",
+    "post_code": "815000",
+    "area_code": "0976",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 339,
+    "pid": 331,
+    "city_code": "101150901",
+    "city_name": "海西蒙古族藏族自治州",
+    "post_code": "817000",
+    "area_code": "0977",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 340,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "宁夏",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 341,
+    "pid": 340,
+    "city_code": "101170101",
+    "city_name": "银川",
+    "post_code": "750000",
+    "area_code": "0951",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 342,
+    "pid": 340,
+    "city_code": "101170201",
+    "city_name": "石嘴山",
+    "post_code": "753000",
+    "area_code": "0952",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 343,
+    "pid": 340,
+    "city_code": "101170301",
+    "city_name": "吴忠",
+    "post_code": "751100",
+    "area_code": "0953",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 344,
+    "pid": 340,
+    "city_code": "101170401",
+    "city_name": "固原",
+    "post_code": "756000",
+    "area_code": "0954",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 345,
+    "pid": 340,
+    "city_code": "101170501",
+    "city_name": "中卫",
+    "post_code": "755000",
+    "area_code": "0955",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 346,
+    "pid": 0,
+    "city_code": "",
+    "city_name": "新疆",
+    "post_code": "null",
+    "area_code": "null",
+    "ctime": "null"
+},
+{
+    "id": 347,
+    "pid": 346,
+    "city_code": "101130101",
+    "city_name": "乌鲁木齐",
+    "post_code": "830000",
+    "area_code": "0991",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 348,
+    "pid": 346,
+    "city_code": "101130201",
+    "city_name": "克拉玛依",
+    "post_code": "834000",
+    "area_code": "0990",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 349,
+    "pid": 346,
+    "city_code": "101130301",
+    "city_name": "吐鲁番",
+    "post_code": "838000",
+    "area_code": "0995",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 350,
+    "pid": 346,
+    "city_code": "101131201",
+    "city_name": "哈密",
+    "post_code": "839000",
+    "area_code": "0902",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 351,
+    "pid": 346,
+    "city_code": "101130401",
+    "city_name": "昌吉回族自治州",
+    "post_code": "831100",
+    "area_code": "0994",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 352,
+    "pid": 346,
+    "city_code": "101131601",
+    "city_name": "博尔塔拉蒙古自治州",
+    "post_code": "833400",
+    "area_code": "0909",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 353,
+    "pid": 346,
+    "city_code": "101130601",
+    "city_name": "巴音郭楞蒙古自治州",
+    "post_code": "841000",
+    "area_code": "0996",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 354,
+    "pid": 346,
+    "city_code": "101130701",
+    "city_name": "阿克苏地区",
+    "post_code": "843000",
+    "area_code": "0997",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 355,
+    "pid": 346,
+    "city_code": "101131501",
+    "city_name": "克孜勒苏柯尔克孜自治州",
+    "post_code": "845350",
+    "area_code": "0908",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 356,
+    "pid": 346,
+    "city_code": "101130901",
+    "city_name": "喀什地区",
+    "post_code": "844000",
+    "area_code": "0998",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 357,
+    "pid": 346,
+    "city_code": "101131301",
+    "city_name": "和田地区",
+    "post_code": "848000",
+    "area_code": "0903",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 358,
+    "pid": 346,
+    "city_code": "101131001",
+    "city_name": "伊犁哈萨克自治州",
+    "post_code": "835000",
+    "area_code": "0999",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 359,
+    "pid": 346,
+    "city_code": "101131101",
+    "city_name": "塔城地区",
+    "post_code": "834700",
+    "area_code": "0901",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 360,
+    "pid": 346,
+    "city_code": "101131401",
+    "city_name": "阿勒泰地区",
+    "post_code": "836500",
+    "area_code": "0906",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 361,
+    "pid": 0,
+    "city_code": "101010100",
+    "city_name": "北京",
+    "post_code": "100000",
+    "area_code": "010",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 362,
+    "pid": 0,
+    "city_code": "101030100",
+    "city_name": "天津",
+    "post_code": "300000",
+    "area_code": "022",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 363,
+    "pid": 0,
+    "city_code": "101020100",
+    "city_name": "上海",
+    "post_code": "200000",
+    "area_code": "021",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 364,
+    "pid": 0,
+    "city_code": "101040100",
+    "city_name": "重庆",
+    "post_code": "400000",
+    "area_code": "023",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 365,
+    "pid": 0,
+    "city_code": "101320100",
+    "city_name": "香港",
+    "post_code": "999077",
+    "area_code": "00852",
+    "ctime": "2026-01-29 10:00:00"
+},
+{
+    "id": 366,
+    "pid": 0,
+    "city_code": "101330100",
+    "city_name": "澳门",
+    "post_code": "999078",
+    "area_code": "00853",
+    "ctime": "2026-01-29 10:00:00"
+}
+]

@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>weatherIcons/day/暴雪.png</file>
+        <file>weatherIcons/day/暴雨.png</file>
+        <file>weatherIcons/day/雷阵雨.png</file>
+        <file>weatherIcons/day/晴.png</file>
+        <file>weatherIcons/day/阴.png</file>
+    </qresource>
+</RCC>
